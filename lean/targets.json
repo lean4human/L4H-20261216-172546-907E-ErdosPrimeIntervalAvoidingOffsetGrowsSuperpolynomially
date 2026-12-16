@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-172546-907E-ErdosPrimeIntervalAvoidingOffsetGrowsSuperpolynomially",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b9b24ecbb97eadd77dd9b74a9c6fff743f6017194fa830c3985296225df4fdf2",
+      "source": {
+        "revision": "0909bd918060c4e312c30fe8753e19fb908aed96",
+        "path": "README.md",
+        "sha256": "86f886ddc55e7e1bf6b6cf0672b92c87654feffe66c2564ad1e40d37d7bb2aad",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 3, printed page 78, PDF page 8. In the paragraph on the least offset of a block avoiding prime factors between its length and twice its length, see the first inequality after “I would expect that”.",
+        "prior_credit": "Paul Erdős posed the lower-bound conjecture. Wouter van Doorn and Quanyu Tang proved a stronger bound in Theorem 1.1 of their 2026 preprint. Their least endpoint is the least offset plus the block length plus one."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $d$, there is a positive integer threshold $n_0$ such that every integer $n$ with $n\\ge n_0$ satisfies\n\n$$m_n>n^d.$$",
+          "title": "Erdős Problem 451 on the superpolynomial growth of the least offset avoiding a prime interval",
+          "value": "A formal statement makes the least offset, the open prime interval, and the threshold for each power explicit. It provides a target for formalizing the corresponding consequence of Theorem 1.1."
+        },
+        "zh": {
+          "statement": "对每个正整数 $d$，存在一个正整数阈值 $n_0$，使每个满足 $n\\ge n_0$ 的整数 $n$ 都有\n\n$$m_n>n^d.$$",
+          "title": "埃尔德什第 451 题中避开指定区间素因子所需最小偏移量的超多项式下界",
+          "value": "形式化目标明确给出最小偏移量、素数开区间，以及每个幂次各自的阈值。它可用于形式化定理 1.1 的相应推论。"
+        }
+      }
+    }
+  }
 }
